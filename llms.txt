@@ -9,5 +9,5 @@ Go beyond Android's basic battery monitor. Track true wear, health, aging metric
 - Privacy First: No forced ads, no telemetry data collected, no bloatware.
 
 ## Resources & Links
-- Full Documentation: https://github.io
+- Full Documentation: https://sdeg1289gmailcom.github.io/BatteryGuardian/
 - Official Website: https://sdeg1289gmailcom.github.io/BatteryGuardian/
