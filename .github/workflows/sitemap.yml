@@ -3,7 +3,7 @@ name: Generate XML Sitemap Automatically
 on:
   push:
     branches:
-      - main  # Change this to 'master' if your default repository branch uses master
+      - main
   workflow_dispatch:
 
 permissions:
@@ -15,16 +15,15 @@ jobs:
     name: Generate a sitemap
     steps:
     - name: Checkout the repository code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       with:
-        fetch-depth: 0 # Required to accurately analyze file modification history
+        fetch-depth: 0
 
     - name: Run Sitemap Generator Tool
       uses: cicirello/generate-sitemap@v1
       with:
         base-url-path: https://sdeg1289gmailcom.github.io/BatteryGuardian
-        drop-index-html: true
-        exclude-html-files: googlee018ff0e0f0d40b4.html
+        exclude-paths: googlee018ff0e0f0d40b4.html
 
     - name: Commit and Push the generated sitemap file
       env:
